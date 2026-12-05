@@ -1,0 +1,6 @@
+{
+  "name": "Hành Tinh Sống Chung",
+  "description": "Giả lập hành tinh 3D Low-Poly tương tác thời gian thực cùng cộng đồng: trồng cây, gọi mưa, xây nhà, thả sinh vật và giữ gìn hệ sinh thái.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
